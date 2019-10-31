@@ -1,0 +1,1 @@
+A simple dialog box is a window without an icon in the header and message.
