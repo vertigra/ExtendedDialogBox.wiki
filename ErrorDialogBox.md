@@ -1,0 +1,1 @@
+The error dialog box is a window with an error icon in the header and body of the message.
