@@ -1,3 +1,5 @@
+[Home](https://github.com/vertigra/ExtendedDialogBox/wiki/home)
+
 **How to use**        
 * [ErrorDialogBox](https://github.com/vertigra/ExtendedDialogBox/wiki/Error-DialogBox)
 * [InformationDialogBox](https://github.com/vertigra/ExtendedDialogBox/wiki/Information-DialogBox)
