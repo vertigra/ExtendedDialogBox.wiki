@@ -17,7 +17,7 @@ Edit labels & title
 
 Return result
 ---
-* [Dialog box result]()
+* [Dialog box result](https://github.com/vertigra/ExtendedDialogBox/wiki/Dialog-box-result)
 
 **Focus**
 ---    
