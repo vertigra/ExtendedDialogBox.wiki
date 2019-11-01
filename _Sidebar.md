@@ -19,12 +19,12 @@ Return result
 ---
 * [Dialog box result](https://github.com/vertigra/ExtendedDialogBox/wiki/Dialog-box-result)
 
-**Focus**
+Focus
 ---    
 * [Default focus](https://github.com/vertigra/ExtendedDialogBox/wiki/Default-focus)
 * [Focus managment](https://github.com/vertigra/ExtendedDialogBox/wiki/Focus-managment)
 
-**Button sets** 
+Button sets 
 ---   
 * [Ok Button](https://github.com/vertigra/ExtendedDialogBox/wiki/Ok-Button)
 * [OkCancel Button](https://github.com/vertigra/ExtendedDialogBox/wiki/OkCancel-Button)
