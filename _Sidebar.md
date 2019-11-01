@@ -26,7 +26,7 @@ Return result
 
 **Button sets** 
 ---   
-* [Ok Button]()
+* [Ok Button](https://github.com/vertigra/ExtendedDialogBox/wiki/Ok-Button)
 * [OkCancel Button]()
 * [YesNo Button]()
 * [YesNoCancel Button]()
