@@ -13,7 +13,7 @@ Types of dialog boxes
 Edit labels & title
 ---
 * [Editing dialog box title](https://github.com/vertigra/ExtendedDialogBox/wiki/Editing-dialog-box-title)
-* [Edit button labels]()
+* [Editing button labels](https://github.com/vertigra/ExtendedDialogBox/wiki/Editing-button-labels)
 
 Return result
 ---
