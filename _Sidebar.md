@@ -21,7 +21,7 @@ Return result
 
 **Focus**
 ---    
-* [Default focus]()
+* [Default focus](https://github.com/vertigra/ExtendedDialogBox/wiki/Default-focus)
 * [Focus managment]()
 
 **Button sets** 
