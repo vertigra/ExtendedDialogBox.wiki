@@ -15,11 +15,13 @@
 ---
 * [Dialog box result]()
 
-**Focus**    
+**Focus**
+---    
 * [Default focus](https://github.com/themehrdad/NetTelebot/wiki/Development-tools-and-component)
 * [Focus managment](https://github.com/themehrdad/NetTelebot/wiki/Stages-of-development)
 
-**Button sets**    
+**Button sets** 
+---   
 * [Ok Button]()
 * [OkCancel Button]()
 * [YesNo Button]()
