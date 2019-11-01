@@ -1,4 +1,5 @@
 A simple dialog box is a window without an icon in the header and message.
+Default window title is empty. How to change it, you can read [here](https://github.com/vertigra/ExtendedDialogBox/wiki/Editing-dialog-box-title)
 
 In the simple case, it is enough
 
