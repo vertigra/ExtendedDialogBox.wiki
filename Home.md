@@ -4,8 +4,8 @@ Types of dialog boxes
 ---
 * [SimpleDialogBox](https://github.com/vertigra/ExtendedDialogBox/wiki/Simple-DialogBox)       
 * [InformationDialogBox](https://github.com/vertigra/ExtendedDialogBox/wiki/Information-DialogBox)
-* [QuestionDialogBox](https://github.com/vertigra/ExtendedDialogBox/wiki/QuestionDialogBox)
-* [WarningDialogBox](https://github.com/vertigra/ExtendedDialogBox/wiki/WarningDialogBox)
+* [QuestionDialogBox](https://github.com/vertigra/ExtendedDialogBox/wiki/Question-DialogBox)
+* [WarningDialogBox](https://github.com/vertigra/ExtendedDialogBox/wiki/Warning-DialogBox)
 * [ErrorDialogBox](https://github.com/vertigra/ExtendedDialogBox/wiki/Error-DialogBox)
 * [PasswordDialogBox](https://github.com/vertigra/ExtendedDialogBox/wiki/PasswordDialogBox)
 * [PasswordConfirmDialogBox](https://github.com/vertigra/ExtendedDialogBox/wiki/PasswordConfirmDialogBox)
