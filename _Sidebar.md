@@ -1,17 +1,21 @@
 [Home](https://github.com/vertigra/ExtendedDialogBox/wiki/home)
 
-**How to use** 
+Types of dialog boxes
+---
 * [SimpleDialogBox](https://github.com/vertigra/ExtendedDialogBox/wiki/Simple-DialogBox)       
 * [InformationDialogBox](https://github.com/vertigra/ExtendedDialogBox/wiki/Information-DialogBox)
 * [QuestionDialogBox](https://github.com/vertigra/ExtendedDialogBox/wiki/QuestionDialogBox)
 * [WarningDialogBox](https://github.com/vertigra/ExtendedDialogBox/wiki/WarningDialogBox)
 * [ErrorDialogBox](https://github.com/vertigra/ExtendedDialogBox/wiki/Error-DialogBox)
----
 * [PasswordDialogBox](https://github.com/vertigra/ExtendedDialogBox/wiki/PasswordDialogBox)
 * [PasswordConfirmDialogBox](https://github.com/vertigra/ExtendedDialogBox/wiki/PasswordConfirmDialogBox)
+
+Edit labels & title
 ---
 * [Edit dialog box title]()
 * [Edit button labels]()
+
+Return result
 ---
 * [Dialog box result]()
 
