@@ -1,6 +1,6 @@
-How to use::
-https://github.com/vertigra/ExtendedDialogBox/wiki/Error-DialogBox[ErrorDialogBox] +
-https://github.com/vertigra/ExtendedDialogBox/wiki/Information-DialogBox[InformationDialogBox] +
+How to use    
+* [ErrorDialogBox](https://github.com/vertigra/ExtendedDialogBox/wiki/Error-DialogBox)
+* [InformationDialogBox](https://github.com/vertigra/ExtendedDialogBox/wiki/Information-DialogBox)
 https://github.com/vertigra/ExtendedDialogBox/wiki/PasswordConfirmDialogBox[PasswordConfirmDialogBox] +
 https://github.com/vertigra/ExtendedDialogBox/wiki/PasswordDialogBox[PasswordDialogBox] +
 https://github.com/vertigra/ExtendedDialogBox/wiki/QuestionDialogBox[QuestionDialogBox] +
