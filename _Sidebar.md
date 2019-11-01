@@ -29,6 +29,6 @@ Return result
 * [Ok Button](https://github.com/vertigra/ExtendedDialogBox/wiki/Ok-Button)
 * [OkCancel Button](https://github.com/vertigra/ExtendedDialogBox/wiki/OkCancel-Button)
 * [YesNo Button](https://github.com/vertigra/ExtendedDialogBox/wiki/YesNo-Button)
-* [YesNoCancel Button]()
+* [YesNoCancel Button](https://github.com/vertigra/ExtendedDialogBox/wiki/YesNoCancel-Button)
 * [OkYesNoCancel Button]()
 
