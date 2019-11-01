@@ -1,4 +1,4 @@
-_How to use_ ::
+How to use:
 https://github.com/vertigra/ExtendedDialogBox/wiki/Error-DialogBox[ErrorDialogBox] +
 https://github.com/vertigra/ExtendedDialogBox/wiki/Information-DialogBox[InformationDialogBox] +
 https://github.com/vertigra/ExtendedDialogBox/wiki/PasswordConfirmDialogBox[PasswordConfirmDialogBox] +
@@ -9,3 +9,5 @@ https://github.com/vertigra/ExtendedDialogBox/wiki/WarningDialogBox[How use prox
 Focus::
   https://github.com/themehrdad/NetTelebot/wiki/Development-tools-and-component[Default focus] +
   https://github.com/themehrdad/NetTelebot/wiki/Stages-of-development[Focus managment]
+
+*Test*
