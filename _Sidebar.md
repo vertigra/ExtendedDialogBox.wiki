@@ -21,8 +21,8 @@ Return result
 
 **Focus**
 ---    
-* [Default focus](https://github.com/themehrdad/NetTelebot/wiki/Development-tools-and-component)
-* [Focus managment](https://github.com/themehrdad/NetTelebot/wiki/Stages-of-development)
+* [Default focus]()
+* [Focus managment]()
 
 **Button sets** 
 ---   
